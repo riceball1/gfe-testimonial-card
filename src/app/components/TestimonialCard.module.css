@@ -1,0 +1,21 @@
+.card {
+    width: 330px;
+    height: 233px;
+    color: #525252;
+    margin: 100px auto;
+}
+
+.profile {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+/* .profile h2 {
+    color: #171717;
+    font-weight: bolder;
+}
+
+.profile p {
+    font-size: 14px;
+} */
